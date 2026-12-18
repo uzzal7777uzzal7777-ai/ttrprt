@@ -10,9 +10,9 @@ from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton, CallbackQu
 from fake_useragent import UserAgent
 
 # ============= SYSTEM_CONFIG =============
-BOT_TOKEN = "8780076696:AAGYV3KHzBcp2Q7FPGzN_5rx1Pr_SRWh-OA"
-DEVELOPER_USERNAME = "Aegriss"
-CHANNEL_LINK = "https://t.me/+xScEFigNbXMzNGM0"
+BOT_TOKEN = "9188712446:AAG2Cp84U7R7Ct9iRE3703ynPCCliIuQmWs"
+DEVELOPER_USERNAME = "@EREN_RYVEN"
+CHANNEL_LINK = "https://t.me/aboutryven"
 
 SESSION_POOL = [
     "a0f49aaf1ecd041dc6469aa9de3e8a8b", "35af0ab71fa286b4d32fa794eab67766",
